@@ -1,0 +1,7 @@
+{
+  "threads": 5,
+  "delay_start_thread": [3, 10],
+  "delay_account": [10, 50],
+  "delay_action": [3, 10],
+  "reset_hour_vn": 7
+}
